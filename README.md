@@ -168,6 +168,12 @@ private val flowerModel = FlowerModel.newInstance(ctx, options)
 
 4. 首次启动应用时，在手机端同意相机权限申请，应用将开启实时预览，底部列表实时展示花卉识别结果与置信度。
 
+<img width="344" height="692" alt="3ec6af6495ce2f806827ec9c9409824b" src="https://github.com/user-attachments/assets/f4bac956-2aef-4139-a613-6a635e7afec3" />
+<img width="456" height="948" alt="6c11d8ace89e8134962127c57fdc2a9f" src="https://github.com/user-attachments/assets/0590e4ab-ddde-4f56-9adc-b92436d3d091" />
+<img width="1764" height="532" alt="846244ab3222cfe8059180a42744841b" src="https://github.com/user-attachments/assets/080df383-8771-4e4d-bdc6-e6389e851cea" />
+<img width="352" height="776" alt="6aac668f237869b679ece4b13ea9f876" src="https://github.com/user-attachments/assets/8e1f0e55-4b90-438b-9f98-caa91f2169fa" />
+
+
 ### 3\.7 代码上传与 README 编写
 
 1. 在 Mac 终端进入项目根目录，执行以下命令提交代码到本地 Git 仓库：
